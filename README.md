@@ -2,26 +2,24 @@
 
 ### Software Test Engineer | QA Specialist
 
-Software Test Engineer with 3+ years of experience in manual testing of web-based ERP systems and mobile applications on Android and iOS, with experience in e-commerce and shipping integrations.
+Software Test Engineer with 4+ years of experience in manual and API testing of web-based systems and mobile applications on Android and iOS, across logistics, e-commerce integrations, printing, and on-demand services.
 
 ## 💼 Experience Highlights
 
-- Manual testing of a web-based shipping ERP and its customer and courier mobile apps (Android & iOS)
-- Testing of an order-integration application connecting e-commerce platforms (Shopify, Salla, Zid, EasyOrder) with shipping companies
+- QA for a web-based logistics platform with customer and courier mobile apps (Android & iOS), including integrations with Shopify, Salla, Zid, EasyOrder, and shipping companies
+- Testing of client platforms for printing and on-demand services, from shopping carts and payments to financial settlement
+- Comparative testing between legacy and refactored versions during a frontend redesign
 - Functional, regression, smoke, sanity, and UAT testing across multiple production releases
-- Requirements analysis and test case design
-- Bug reporting and defect tracking in Jira
-- API testing (GraphQL) with Postman
+- API testing (GraphQL) with Postman and defect tracking in Jira
 
 ## 🛠️ Skills & Tools
 
 | Area | Details |
 |---|---|
-| Testing Types | Manual, Functional, Regression, Smoke, Sanity, UAT |
+| Testing Types | Manual, Functional, Regression, Smoke, Sanity, Integration, Compatibility, Exploratory, UAT |
 | Platforms | Web applications, Android & iOS (real devices) |
 | API Testing | Postman, GraphQL |
 | Defect Tracking | Jira |
-| QA Practice | Test case design, requirements analysis, bug reporting |
 
 ## 🌱 Currently Learning
 
@@ -35,4 +33,4 @@ To grow from manual QA into a well-rounded QA Engineer who combines manual testi
 
 ## 📫 Connect
 
-- LinkedIn: [Amany Mostafa Dahshan](https://www.linkedin.com/in/amany-mostafa-dahshan-4a9320247/)
+- LinkedIn: [Amany Dahshan](https://www.linkedin.com/in/amany-dahshan-4a9320247)
